@@ -15,103 +15,102 @@
 
   Monitor live soil moisture, temperature, humidity, AQI, and evapotranspiration across every grow zone.<br />
   Automate pump cycles safely with **Sentinel AI™ Autopilot**, rain-skip weather intelligence, and multi-layered hardware safeguards.<br />
-  Diagnose crop stress in real time with a multilingual **Neural Botanist** supporting English, Hindi, and Gujarati — on Web, PWA, and Android.
+  Diagnose crop stress in real time with a multilingual **Neural Botanist** supporting English, Hindi, and Gujarati — crafted mobile-first for Android & PWA.
 
-  [Overview](#an-intelligent-command-center-for-smart-irrigation) • [How it works](#how-it-works) • [Mobile Experience](#mobile-experience-android--pwa) • [Architecture](#system-architecture--hardware) • [Install](#install) • [Tech Stack](#supported-tech-stack) • [Documentation](#documentation)
+  [Overview](#an-intelligent-command-center-for-smart-irrigation) • [App Screens](#app-screens-mobile-view) • [Architecture](#system-architecture--hardware) • [Install](#install) • [Tech Stack](#supported-tech-stack) • [Documentation](#documentation)
   <br />
   <br />
 </div>
-
-<p align="center">
-  <img src="./readme-assets/hero-dashboard.png" alt="Eco-Drip Command Center Dashboard" width="100%">
-</p>
-
-## An intelligent command center for smart irrigation
-Most DIY irrigation setups stop at a raw relay timer or a serial monitor printout. Keeping real crops thriving without wasting water takes far more: live environmental context, resilient wireless hardware bridges, weather-aware scheduling, hard safety limits that prevent over-watering when a sensor faults, and instant botanical guidance right in the field.
-
-**Eco-Drip** is a full-stack IoT smart irrigation platform designed and built by **DHRUV PATEL**. It connects **Arduino UNO R4 WiFi** sensor nodes over **WiFi Mesh** or **USB Web Serial** to a **React 19 + TypeScript** dashboard, backed by **Node.js / Express**, **Supabase PostgreSQL**, and a multi-model AI advisory layer — packaged cleanly as both an installable **Progressive Web App (PWA)** and a native **Capacitor 8 Android APK**.
-
----
-
-## How it works
-
-### 1. Secure Access & Smart Hub Onboarding
-Sign in with email & password, Google OAuth, or 6-digit OTP verification powered by the Express authentication backend. First-time growers are guided through a quick setup wizard to configure their farm type, soil profile, location, and default units.
-<div align="center">
-  <img src="./readme-assets/login-auth.png" alt="Eco-Drip Login & Authentication" width="85%">
-</div>
-<br />
-
-### 2. Live Weather, ET Index & Hydraulic Control
-Open the **Home** dashboard *(see full hero preview at the top of this page)* for an immediate environmental snapshot: live temperature, wind speed, **AQI**, **evapotranspiration (`ET`) index**, rainfall status, and a 5-day weather forecast. Trigger an instant **Hydraulic Core** manual override or run a full ecosystem **Health Audit** directly from the main deck.
-<br />
-
-### 3. Mesh Network Nodes & Hardware Bridge
-Manage every grow zone from the **Nodes** terminal. Connect directly to your **Arduino UNO R4 WiFi** via **USB Bridge (Web Serial)** on desktop or **Wireless Link (WiFi HTTP polling)** on mobile and Android APK. Toggle the main pump, monitor per-zone moisture telemetry bars, configure auto-pilot trigger thresholds, and track battery, solar health, pH, and NPK metrics.
-<div align="center">
-  <img src="./readme-assets/nodes-grid.png" alt="Eco-Drip Mesh Network & IoT Nodes" width="85%">
-</div>
-<br />
-
-### 4. EcoMap — 3D Holographic Zone Topology
-Switch to the **Eco Map** view inside the Nodes terminal to visualize every deployed sensor node in a glowing isometric 3D spatial grid—surfacing real-time soil moisture, pH, ambient temperature, and signal fidelity at a glance.
-<div align="center">
-  <img src="./readme-assets/ecomap-3d.png" alt="EcoMap 3D Holographic Spatial Topology" width="85%">
-</div>
-<br />
-
-### 5. Sentinel AI™ Autonomous Autopilot
-**Eco-Drip Sentinel AI™** continuously evaluates smoothed sensor telemetry and safely operates your pump with zero guesswork. Inspect the **Governance Pipeline**, **AI Specialist Swarm**, **Live Execution Log**, **Explainable AI (XAI)** breakdowns, and **Live Analytics** charts directly inside the autonomous command deck.
-<div align="center">
-  <img src="./readme-assets/autopilot-core.png" alt="Eco-Drip Sentinel AI Autopilot Core" width="85%">
-</div>
-<br />
-
-### 6. Neural Botanist AI & Live Voice Mode
-Ask crop-specific irrigation, pest, or soil pH questions in **English, Hindi, or Gujarati**. Attach leaf photos, browse persistent chat history synced to Supabase, tap quick diagnostic pills, or launch **Live AI** for hands-free voice & camera botanical consultation.
-<div align="center">
-  <img src="./readme-assets/ai-advisor.png" alt="Eco-Drip Neural Botanist AI Advisor" width="85%">
-</div>
-<br />
-
-### 7. Species Index & Foliage Optics Scanner
-Explore curated crop care profiles with filterable categories (`Grain`, `Fruit`, `Vegetable`, `Spice`, `Medicinal`, `Succulent`, `Flower`, `Tree`, `Irrigation`) covering NPK ratios, pH ranges, ideal soil, harvest timelines, pests, and trilingual descriptions. Switch to **Optics** to scan foliage photos for disease and stress diagnostics.
-<div align="center">
-  <img src="./readme-assets/discovery-scan.png" alt="Eco-Drip Species Index & Foliage Scanner" width="85%">
-</div>
-<br />
-
-### 8. Weather-Aware Irrigation Planner
-Build recurring weekly or date-specific watering cycles per zone with start times, durations, and active day toggles. When precipitation is detected in the 5-day forecast, **Rain Skip** automatically suspends scheduled cycles until soil moisture stabilizes — eliminating wasted water.
-<div align="center">
-  <img src="./readme-assets/planner.png" alt="Eco-Drip Smart Irrigation Planner" width="85%">
-</div>
-<br />
-
-### 9. EcoHub Community & Water-Saving Milestones
-Earn XP from smart irrigations and hardware actions, level up your grower profile, compete on the **Global Rank** leaderboard by liters saved, and unlock sustainability **Milestones**.
-<div align="center">
-  <img src="./readme-assets/community-ecohub.png" alt="Eco-Drip EcoHub Community Leaderboard" width="85%">
-</div>
-
----
-
-## Mobile Experience (Android & PWA)
-Built mobile-first with safe-area padding, bottom tab navigation, native local notifications, camera/geolocation plugins, and dark/light theme support — ready to install as a **PWA** or deploy as an **Android APK** via **Capacitor 8**.
 
 <table align="center">
   <tr>
     <td align="center" width="33%">
-      <img src="./readme-assets/mobile-dashboard.png" alt="Mobile Dashboard" width="100%"><br />
-      <sub><b>Dashboard</b> — live weather, ET &amp; pump override</sub>
+      <img src="./readme-assets/mobile-dashboard.png" alt="Eco-Drip Mobile Dashboard" width="100%"><br />
+      <sub><b>Dashboard</b> — weather, ET index, AQI &amp; pump override</sub>
     </td>
     <td align="center" width="33%">
-      <img src="./readme-assets/mobile-history.png" alt="Mobile Analytics & Insights" width="100%"><br />
-      <sub><b>Insights &amp; Logs</b> — Recharts water usage &amp; savings</sub>
+      <img src="./readme-assets/mobile-autopilot.png" alt="Eco-Drip Sentinel AI Autopilot" width="100%"><br />
+      <sub><b>Sentinel AI™</b> — autonomous control &amp; safeguards</sub>
     </td>
     <td align="center" width="33%">
-      <img src="./readme-assets/mobile-autopilot.png" alt="Mobile Sentinel AI Autopilot" width="100%"><br />
-      <sub><b>Sentinel AI™</b> — mobile autonomous control deck</sub>
+      <img src="./readme-assets/mobile-history.png" alt="Eco-Drip Insights & Analytics" width="100%"><br />
+      <sub><b>Insights &amp; Logs</b> — Recharts usage &amp; water saved</sub>
+    </td>
+  </tr>
+</table>
+
+## An intelligent command center for smart irrigation
+Most DIY irrigation setups stop at a raw relay timer or a serial monitor printout. Keeping real crops thriving without wasting water takes far more: live environmental context, resilient wireless hardware bridges, weather-aware scheduling, hard safety limits that prevent over-watering when a sensor faults, and instant botanical guidance right in the field.
+
+**Eco-Drip** is a full-stack IoT smart irrigation platform designed and built by **DHRUV PATEL**. It connects **Arduino UNO R4 WiFi** sensor nodes over **WiFi Mesh** or **USB Web Serial** to a mobile-first **React 19 + TypeScript** app, backed by **Node.js / Express**, **Supabase PostgreSQL**, and a multi-model AI advisory layer — packaged cleanly as both an installable **Progressive Web App (PWA)** and a native **Capacitor 8 Android APK**.
+
+---
+
+## App Screens (Mobile View)
+
+### 1. Secure Access & Grower Terminal
+Sign in with email & password, Google OAuth, or 6-digit OTP verification powered by the Express backend. Manage your grower profile, XP level, OLED dark/light theme, EN/HI/GU operations manual, Arduino wiring guide, and **jsPDF** report exports inside **Terminal**.
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="./readme-assets/mobile-login.png" alt="Eco-Drip Mobile Login" width="280"><br />
+      <sub><b>Login &amp; Auth</b> — email, Google OAuth &amp; OTP verification</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./readme-assets/mobile-settings.png" alt="Eco-Drip Terminal Settings" width="280"><br />
+      <sub><b>Terminal &amp; Profile</b> — OLED theme, manual &amp; PDF exports</sub>
+    </td>
+  </tr>
+</table>
+<br />
+
+### 2. Mesh Network Nodes & 3D EcoMap
+Manage every grow zone from the **Nodes** terminal — link Arduino UNO R4 WiFi hardware via **USB Bridge (Web Serial)** or **Wireless Link (WiFi HTTP polling)**, toggle the main pump, tune per-zone moisture trigger thresholds, and switch to the glowing isometric **EcoMap 3D Topology** for live spatial awareness.
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="./readme-assets/mobile-nodes.png" alt="Eco-Drip Mesh Network Nodes" width="280"><br />
+      <sub><b>Nodes Terminal</b> — live moisture bars &amp; auto-pilot sliders</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./readme-assets/mobile-ecomap.png" alt="EcoMap 3D Holographic Topology" width="280"><br />
+      <sub><b>EcoMap 3D</b> — holographic zone status &amp; signal fidelity</sub>
+    </td>
+  </tr>
+</table>
+<br />
+
+### 3. Neural Botanist AI & Species Index
+Chat with the **Neural Botanist** in **English, Hindi, or Gujarati** with live telemetry insights, photo attachments, and hands-free **Live AI** voice mode. Browse the **Species Index** (`Grain`, `Fruit`, `Vegetable`, `Spice`, `Medicinal`, `Succulent`, `Flower`, `Tree`, `Irrigation`) or launch **Optics** for AI foliage diagnostics.
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="./readme-assets/mobile-ai.png" alt="Eco-Drip Neural Botanist AI" width="280"><br />
+      <sub><b>Neural Botanist</b> — telemetry-aware advice &amp; Live AI</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./readme-assets/mobile-discovery.png" alt="Eco-Drip Species Index & Scanner" width="280"><br />
+      <sub><b>Discovery &amp; Optics</b> — species library &amp; foliage scan</sub>
+    </td>
+  </tr>
+</table>
+<br />
+
+### 4. Weather-Aware Planner & EcoHub Community
+Schedule recurring weekly or date-based watering cycles per zone with automatic **Rain Skip** suspension whenever precipitation appears in the 5-day forecast. Earn XP from smart irrigation runs and climb the **EcoHub** global water-saving leaderboard.
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="./readme-assets/mobile-planner.png" alt="Eco-Drip Smart Irrigation Planner" width="280"><br />
+      <sub><b>Smart Planner</b> — active cycles &amp; rain-skip protection</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./readme-assets/mobile-community.png" alt="Eco-Drip EcoHub Community" width="280"><br />
+      <sub><b>EcoHub</b> — global rank leaderboard &amp; milestones</sub>
     </td>
   </tr>
 </table>
@@ -128,7 +127,7 @@ flowchart LR
         S --> A
     end
 
-    subgraph APP["Client App (Web / PWA / Android APK)"]
+    subgraph APP["Client App (Android APK / PWA / Web)"]
         UI["React 19 + TypeScript + Tailwind v4"]
         AP["Sentinel AI™ Autopilot<br/>(Rolling Avg · Cooldown · Hysteresis)"]
         UI <--> AP
@@ -230,11 +229,14 @@ Run **Eco-Drip** locally in just a few steps.
 
 ## Product highlights
 
+**Mobile-First Android & PWA Design**
+Native safe-area spacing, floating bottom navigation bar, OLED-optimized dark theme, local push notifications, camera & geolocation plugins — ready to run in any mobile browser or build as an APK with Capacitor 8.
+
 **Dual Hardware Connectivity**
 Seamlessly switch between direct USB Web Serial (`9600` baud) for desktop bench testing and local WiFi HTTP polling (`/status`) for deployed field nodes and Android APKs.
 
 **Trilingual Botanical Intelligence**
-Full UI manual, crop profiles, AI Botanist chat, and Live AI voice recognition tailored for **English**, **Hindi (`हिन्दी`)**, and **Gujarati (`ગુજરાતી`)**.
+Operations manual, crop profiles, AI Botanist chat, and Live AI voice recognition tailored for **English**, **Hindi (`हिन्दी`)**, and **Gujarati (`ગુજરાતી`)**.
 
 **PDF Reports & Actionable Analytics**
 Tracks daily liters used, estimated water saved, irrigation trigger mix (`Manual` / `Scheduled` / `AI`), moisture stability, and device health — with downloadable **jsPDF** reports straight from Settings.
@@ -268,7 +270,7 @@ Tracks daily liters used, estimated water saved, irrigation trigger mix (`Manual
 - **`src/lib/`**: Core services (`aiService.ts`, `supabase.ts`, `weather.ts`, `activity.ts`).
 - **`lib/`**: Capacitor native helpers (`notifications.ts`, `permissions.ts`, `utils.ts`).
 - **`android/`**: Native Capacitor Android project ready to compile in Android Studio.
-- **`readme-assets/`**: Screenshots featured throughout this README.
+- **`readme-assets/`**: Mobile-view app screenshots featured throughout this README.
 
 ## Project Structure
 
@@ -285,7 +287,7 @@ Eco-Drip-/
 ├── public/                  # PWA manifest, audio worklet, privacy & terms
 ├── assets/ & icons/         # App icons & splash assets
 ├── android/                 # Capacitor 8 Android project
-├── readme-assets/           # README screenshots
+├── readme-assets/           # Mobile-view README screenshots
 └── capacitor.config.ts      # Native mobile configuration
 ```
 
