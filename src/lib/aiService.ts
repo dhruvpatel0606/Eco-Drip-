@@ -16,7 +16,7 @@ const getApiKey = () => {
   } catch(e) {}
   
   if (!key || key.startsWith('AQ.')) {
-    key = 'AIzaSyBXGpIDCquZM7fI-blBQkPPhXlciwXlsuY';
+    key = '';
   }
   
   return key?.toString().trim();
